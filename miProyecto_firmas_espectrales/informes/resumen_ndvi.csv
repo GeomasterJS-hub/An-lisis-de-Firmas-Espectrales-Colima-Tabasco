@@ -1,0 +1,23 @@
+estado,clase,ndvi_mean,ndre_mean,n
+Colima,Agua,0.09233828282828282,0.025635363636363637,99
+Colima,Caminos,0.16533487,0.07919207,100
+Colima,Hoja con estres temprano,0.63099806,0.16692178,100
+Colima,Hoja necrotica,0.59445441,0.05939007,100
+Colima,Hoja sana iluminada,0.81033825,0.24093508,100
+Colima,Hoja sana sombreada,0.8152965,0.24006986,100
+Colima,Maleza acuatica,0.87018517,0.29851146,100
+Colima,Maleza seca,0.3777456,0.09842792,100
+Colima,Plastico,0.7475647285714285,0.5266495428571428,70
+Colima,Sombra intracopa,0.62314513,0.29261543,100
+Colima,Suelo parcialmente desnudo,0.44566709,0.17429274,100
+Tabasco,Agua,-0.29205234,0.02173807,100
+Tabasco,Caminos,0.18488268,0.08995434,100
+Tabasco,Hoja con estres temprano,0.75920597,0.1156025,100
+Tabasco,Hoja necrotica,0.75558743,0.16425172,100
+Tabasco,Hoja sana iluminada,0.82008349,0.25337423,100
+Tabasco,Hoja sana sombreada,0.87858202,0.34403336,100
+Tabasco,Maleza acuatica,0.8658716435643564,0.27695245544554453,101
+Tabasco,Maleza seca,0.40615266,0.18484712,100
+Tabasco,Plastico,0.7415637875,0.3867869,80
+Tabasco,Sombra intracopa,0.86760111,0.46616914,100
+Tabasco,Suelo parcialmente desnudo,0.29332625,0.14467107,100
